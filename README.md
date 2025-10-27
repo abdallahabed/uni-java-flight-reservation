@@ -1,4 +1,6 @@
-
+![Java](https://img.shields.io/badge/language-Java-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-Completed-brightgreen)
 
 # ✈️ Flight Seat Reservation System
 
